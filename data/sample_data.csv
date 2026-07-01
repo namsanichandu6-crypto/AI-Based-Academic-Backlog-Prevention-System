@@ -1,0 +1,21 @@
+student_name,roll_no,email,branch,semester,subject,attendance,assignment_marks,quiz_marks,internal_marks
+Rahul Kumar,CSE001,rahul.kumar@college.edu,CSE,4,Data Structures,70,65,60,55
+Rahul Kumar,CSE001,rahul.kumar@college.edu,CSE,4,Database Systems,75,70,68,65
+Rahul Kumar,CSE001,rahul.kumar@college.edu,CSE,4,Web Development,85,80,78,75
+Rahul Kumar,CSE001,rahul.kumar@college.edu,CSE,4,Operating Systems,68,62,58,52
+Rahul Kumar,CSE001,rahul.kumar@college.edu,CSE,4,Algorithms,80,75,72,70
+Priya Singh,CSE002,priya.singh@college.edu,CSE,4,Data Structures,92,88,85,82
+Priya Singh,CSE002,priya.singh@college.edu,CSE,4,Database Systems,88,84,81,78
+Priya Singh,CSE002,priya.singh@college.edu,CSE,4,Web Development,95,92,90,88
+Priya Singh,CSE002,priya.singh@college.edu,CSE,4,Operating Systems,90,86,83,80
+Priya Singh,CSE002,priya.singh@college.edu,CSE,4,Algorithms,94,90,88,86
+Ajay Patel,ECE001,ajay.patel@college.edu,ECE,4,Digital Circuits,65,60,55,50
+Ajay Patel,ECE001,ajay.patel@college.edu,ECE,4,Signals Systems,70,65,60,55
+Ajay Patel,ECE001,ajay.patel@college.edu,ECE,4,Microprocessors,75,70,68,65
+Ajay Patel,ECE001,ajay.patel@college.edu,ECE,4,Control Systems,68,62,58,52
+Ajay Patel,ECE001,ajay.patel@college.edu,ECE,4,VLSI Design,72,67,64,60
+Neha Sharma,ECE002,neha.sharma@college.edu,ECE,4,Digital Circuits,88,84,81,78
+Neha Sharma,ECE002,neha.sharma@college.edu,ECE,4,Signals Systems,85,81,78,75
+Neha Sharma,ECE002,neha.sharma@college.edu,ECE,4,Microprocessors,90,86,83,80
+Neha Sharma,ECE002,neha.sharma@college.edu,ECE,4,Control Systems,87,83,80,77
+Neha Sharma,ECE002,neha.sharma@college.edu,ECE,4,VLSI Design,91,87,84,81
